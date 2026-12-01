@@ -4,13 +4,16 @@ Official asset repository for **Arcoda AI** - the production AI game development
 
 ## 📦 What's Inside
 
-This repository contains **89 professionally curated asset packs** organized for seamless integration into Arcoda's AI-powered game generation system.
+This repository contains **92 professionally curated asset packs** organized for seamless integration into Arcoda's AI-powered game generation system.
 
 ### 🎮 Categories
 
-- **3D Models** (`/3d/`) - GLB, FBX, OBJ formats
+- **3D Models** (`/3d/`) - GLB, FBX, OBJ formats (42 packs)
   - Vehicles (cars, racing, toys, trains, watercraft)
   - Characters (blocky, toon, animated protagonists/survivors)
+  - **Weapons (NEW!)** - 19 weapon models (AK-47, M4A1, shotgun, sniper, grenades)
+  - **Interior Environments (NEW!)** - Abandoned house with textures
+  - **FPS Arms (NEW!)** - First-person viewmodel arms (rigged & animated)
   - Buildings (city kits, castles, furniture, food)
   - Environments (space, pirate, holiday, graveyard, survival)
   - Isometric miniatures (dungeon, farm, library, prototype)

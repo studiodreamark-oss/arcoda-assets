@@ -1,12 +1,19 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "lastUpdated": "2026-12-02",
-  "totalPacks": 89,
+  "totalPacks": 92,
   "baseUrl": "https://studiodreamark-oss.github.io/arcoda-assets",
   "categories": {
     "3d": {
       "description": "3D models in GLB, FBX, and OBJ formats",
       "packs": {
+        "weapons": [
+          "weapons"
+        ],
+        "fps": [
+          "fps-arms",
+          "interior-house"
+        ],
         "vehicles": [
           "car-kit",
           "racing-kit",
