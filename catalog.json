@@ -1,0 +1,168 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2026-12-02",
+  "totalPacks": 89,
+  "baseUrl": "https://studiodreamark-oss.github.io/arcoda-assets",
+  "categories": {
+    "3d": {
+      "description": "3D models in GLB, FBX, and OBJ formats",
+      "packs": {
+        "vehicles": [
+          "car-kit",
+          "racing-kit",
+          "toy-car-kit",
+          "train-kit",
+          "watercraft"
+        ],
+        "characters": [
+          "blocky-characters",
+          "toon-characters",
+          "animated-protagonists",
+          "animated-retro",
+          "animated-survivors",
+          "kaykit-adventurers"
+        ],
+        "buildings": [
+          "building-kit",
+          "castle-kit",
+          "city-kit-industrial",
+          "city-kit-suburban",
+          "city-kit-roads",
+          "furniture-kit",
+          "food-kit"
+        ],
+        "environments": [
+          "space-kit",
+          "space-station-kit",
+          "pirate-kit",
+          "graveyard-kit",
+          "holiday-kit",
+          "survival-kit",
+          "coaster-kit",
+          "retro-urban-kit",
+          "retro-fantasy-kit"
+        ],
+        "isometric": [
+          "isometric-bases",
+          "isometric-dungeon",
+          "isometric-farm",
+          "isometric-library",
+          "isometric-prototype"
+        ],
+        "special": [
+          "road-tiles",
+          "fish-pack",
+          "cube-pets",
+          "planets",
+          "skyboxes",
+          "skyboxes-space",
+          "retro-world"
+        ]
+      }
+    },
+    "2d": {
+      "description": "2D sprites, UI elements, and textures",
+      "packs": {
+        "characters": [
+          "animal-pack",
+          "platformer-characters",
+          "shape-characters",
+          "mini-characters",
+          "pixel-vehicles"
+        ],
+        "ui": [
+          "ui-pack",
+          "ui-pack-rpg",
+          "input-prompts-pixel",
+          "input-prompts-pixel-1bit",
+          "crosshair-pack",
+          "minimap-pack"
+        ],
+        "environments": [
+          "platformer-pack",
+          "top-down-shooter",
+          "pirate-pack",
+          "foliage-sprites",
+          "background-elements"
+        ],
+        "miniGames": [
+          "mini-arcade",
+          "mini-arena",
+          "mini-dungeon",
+          "mini-shop",
+          "tiny-battle",
+          "tiny-city",
+          "tiny-dungeon",
+          "tiny-farm",
+          "tiny-ski"
+        ],
+        "textures": [
+          "prototype-textures",
+          "retro-textures-fantasy",
+          "retro-textures-liminal",
+          "pattern-pack"
+        ],
+        "particles": [
+          "smoke-particles",
+          "splat-pack",
+          "googly-eyes",
+          "yellow-paint-pack"
+        ],
+        "other": [
+          "generic-items",
+          "mobile-controls",
+          "development-essentials"
+        ]
+      }
+    },
+    "audio": {
+      "description": "Sound effects, music, and voiceovers",
+      "packs": {
+        "sfx": [
+          "impact-sounds",
+          "interface-sounds",
+          "sci-fi-sounds",
+          "ui-audio",
+          "digital-audio"
+        ],
+        "music": [
+          "rpg-audio"
+        ],
+        "voiceovers": [
+          "voiceover-fighter"
+        ]
+      }
+    },
+    "fonts": {
+      "description": "TTF font files",
+      "packs": [
+        "kenney-fonts"
+      ]
+    },
+    "starterKits": {
+      "description": "Complete Godot project templates",
+      "packs": [
+        "3d-platformer",
+        "fps",
+        "city-builder",
+        "racing",
+        "match-3",
+        "basic-scene"
+      ]
+    }
+  },
+  "usage": {
+    "3d": "Use for 3D games, WebGL experiences, and immersive environments",
+    "2d": "Use for 2D games, UI design, and sprite-based games",
+    "audio": "Background music, sound effects, and character voices",
+    "fonts": "Game UI text and HUD elements",
+    "starterKits": "Starting templates for rapid prototyping"
+  },
+  "formats": {
+    "3d": ["GLB", "FBX", "OBJ", "MTL"],
+    "2d": ["PNG", "SVG"],
+    "audio": ["WAV", "OGG", "MP3"],
+    "fonts": ["TTF", "OTF"]
+  },
+  "license": "CC0 Public Domain (Kenney assets) - Use freely in any project"
+}
